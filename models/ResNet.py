@@ -6,7 +6,7 @@ class ResNet(nn.Module):
     def __init__(self, n_classes):
         super().__init__()
 
-        self.model = torchvision.models.resnet101(weights='IMAGENET1K_V1')
+        self.model = torchvision.models.resnet101(weights='IMAGENET1K_V2')
 
         for param in self.model.parameters():
             param.requires_grad = False

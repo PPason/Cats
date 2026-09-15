@@ -10,7 +10,7 @@ labels = [x for x in range(len(cats))]
 path = "images"
 dir_list = os.listdir(path)
 
-t =  DenseNet121_Weights.IMAGENET1K_V1.transforms()
+t = DenseNet121_Weights.IMAGENET1K_V1.transforms()
 
 X_tensor = None
 prev = None

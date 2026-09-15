@@ -1,4 +1,5 @@
 from models.DenseNet import DenseNet
+from models.MaxVit import MaxVit
 from models.ResNet import ResNet
 
 resnet = ResNet(12)
@@ -10,3 +11,8 @@ densenet = DenseNet(12)
 
 print(densenet.model.classifier.in_features)
 print(densenet.model.classifier.out_features)
+
+maxvit = MaxVit(12)
+
+print(maxvit.model.classifier[5].in_features)
+print(maxvit.model.classifier[5].out_features)
