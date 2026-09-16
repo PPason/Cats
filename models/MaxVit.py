@@ -11,7 +11,6 @@ class MaxVit(nn.Module):
         for param in self.model.parameters():
             param.requires_grad = False
 
-
         self.model.classifier[5] = nn.Linear(self.model.classifier[5].in_features, n_classes)
         self.model.classifier[5].requires_grad = True
 
