@@ -11,11 +11,11 @@ from models.ResNet import ResNet
 from models.ResNet_2 import ResNet_2
 import math
 
-y = torch.load("../data/labels.pt")
+y = torch.load("../../data/cat/labels.pt")
 
-X_resnet = torch.load("../data/data_resnet.pt")
-X_densenet = torch.load("../data/data_densenet.pt")
-X_maxvit = torch.load("../data/data_maxvit.pt")
+X_resnet = torch.load("../../data/cat/data_resnet.pt")
+X_densenet = torch.load("../../data/cat/data_densenet.pt")
+X_maxvit = torch.load("../../data/cat/data_maxvit.pt")
 
 random_state = 42
 

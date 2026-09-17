@@ -2,7 +2,7 @@ import os
 from PIL import Image
 import torchvision.transforms.functional as TF
 
-path = "images"
+path = "../images"
 
 cats = ["Abyssinian", "Bengal", "Birman", "Bombay", "British_Shorthair", "Egyptian_Mau", "Maine_Coon", "Persian", "Ragdoll", "Russian_Blue", "Siamese", "Sphynx"]
 
@@ -20,9 +20,8 @@ for f in dir_list:
 
     if race in cats:
         img = Image.open(f"images/{f}")
-        img_resized = img.resize((224, 224))
 
-        X_image = TF.pil_to_tensor(img_resized)
+        X_image = TF.pil_to_tensor(img)
 
         if X_image.shape[0] != 3:
             files.append(f)

@@ -1,21 +1,29 @@
 import os
 
-path = "images"
+path = "../images"
 dir_list = os.listdir(path)
 
 print(f"all: {len(dir_list)}")
 
 jpg = 0
 mat = 0
+jpeg = 0
+png = 0
 
 for f in dir_list:
     if f.endswith("jpg"):
         jpg += 1
     if f.endswith("mat"):
         mat += 1
+    if f.endswith("jpeg"):
+        jpeg += 1
+    if f.endswith("png"):
+        png += 1
 
 print(f"jpg: {jpg}")
 print(f"mat: {mat}")
+print(f"jpeg: {jpeg}")
+print(f"png: {png}")
 
 races = {}
 

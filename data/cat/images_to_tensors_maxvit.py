@@ -1,16 +1,16 @@
 import os
 import torch
 from PIL import Image
-from torchvision.models import DenseNet121_Weights
+from torchvision.models import MaxVit_T_Weights
 import torchvision.transforms.functional as TF
 
 cats = ["Abyssinian", "Bengal", "Birman", "Bombay", "British_Shorthair", "Egyptian_Mau", "Maine_Coon", "Persian", "Ragdoll", "Russian_Blue", "Siamese", "Sphynx"]
 labels = [x for x in range(len(cats))]
 
-path = "images"
+path = "../images"
 dir_list = os.listdir(path)
 
-t = DenseNet121_Weights.IMAGENET1K_V1.transforms()
+t = MaxVit_T_Weights.IMAGENET1K_V1.transforms()
 
 X_tensor = None
 prev = None
@@ -21,7 +21,7 @@ for f in dir_list:
     race = f[:dot_index]
 
     if race in cats:
-        img = Image.open(f"images/{f}")
+        img = Image.open(f"{path}/{f}")
 
         X_image = TF.pil_to_tensor(img)
         X_image = X_image.unsqueeze(0)
@@ -41,4 +41,4 @@ for f in dir_list:
 
 print(X_tensor.shape)
 
-torch.save(X_tensor.float(), "data_densenet.pt")
+torch.save(X_tensor.float(), "data_maxvit.pt")
