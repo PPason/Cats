@@ -27,7 +27,7 @@ for n_model in range(len(models_names)):
 
 fig, ax = plt.subplots()
 
-ax.set_xlabel("N-th Epoch")
+ax.set_xlabel("N-th Batch")
 ax.set_ylabel("Loss")
 
 for n_model in range(len(models_names)):
@@ -37,31 +37,25 @@ ax.legend()
 
 fig, ax = plt.subplots()
 
-ax.set_xlabel("N-th Epoch")
-ax.set_ylabel("Loss")
-
 for n_model in range(0, 3):
     ax.plot(losses_batch[n_model, :, :].flatten(), label=f"{models_names[n_model]}")
 
-ax.set_xlabel("N-th Epoch")
+ax.set_xlabel("N-th Batch")
 ax.set_ylabel("Loss")
 
 ax.legend()
 
 fig, ax = plt.subplots()
 
-ax.set_xlabel("N-th Epoch")
-ax.set_ylabel("Loss")
-
 for n_model in range(3, 6):
     ax.plot(losses_batch[n_model, :, :].flatten(), label=f"{models_names[n_model]}")
 
-ax.set_xlabel("N-th Epoch")
+ax.set_xlabel("N-th Batch")
 ax.set_ylabel("Loss")
 
 ax.legend()
 
-# plt.show()
+plt.show()
 
 first_line = "       | 0     | 1     | 2     | 3     | 4    |"
 print(first_line)
