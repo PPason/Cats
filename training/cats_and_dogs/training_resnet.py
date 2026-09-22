@@ -11,7 +11,7 @@ random_state = 42
 y = torch.load("../../data/cats_and_dogs/labels.pt")
 y = y.numpy()
 
-n_classes = 25
+n_classes = 2
 
 model = ResNet(n_classes)
 model_name = "ResNet"

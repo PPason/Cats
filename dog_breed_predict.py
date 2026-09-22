@@ -15,12 +15,12 @@ argument2 = sys.argv[2]
 
 models_names = ["ResNet", "DenseNet", "MaxVit"]
 
-dogs = ["american_bulldog", "american_pit_bull_terrier", "basset_hound", "beagle", "boxer",
-        "chihuahua", "english_cocker_spaniel", "english_setter", "german_shorthaired",
-        "great_pyrenees", "havanese", "japanese_chin", "keeshond", "leonberger",
-        "miniature_pinscher", "newfoundland", "pomeranian", "pug", "saint_bernard",
-        "samoyed", "scottish_terrier", "shiba_inu", "staffordshire_bull_terrier",
-        "wheaten_terrier", "yorkshire_terrier"]
+dogs = ["American Bulldog", "American Pitbull terrier", "Basset Hound", "Beagle", "Boxer",
+            "Chihuahua", "English Cocker Spaniel", "English Setter", "German Shorthaired",
+            "Great Pyrenees", "Havanese", "Japanese Chin", "Keeshond", "Leonberger",
+            "Miniature Pinscher", "Newfoundland", "Pomeranian", "Pug", "Saint Bernard",
+            "Samoyed", "Scottish Terrier", "Shiba Inu", "Staffordshire Bullterrier",
+            "Wheaten Terrier", "Yorkshire Terrier"]
 
 model = None
 transform = None
