@@ -51,6 +51,10 @@ img = Image.open(f"{argument1}")
 tensor_img = TF.pil_to_tensor(img)
 tensor_img = tensor_img.unsqueeze(0)
 
+if tensor_img.shape[1] != 3:
+    print("Image has to have 3 channels")
+    exit(0)
+
 transformed_tensor_img = transform(tensor_img)
 
 model.eval()
