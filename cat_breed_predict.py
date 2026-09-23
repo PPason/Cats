@@ -15,7 +15,7 @@ argument2 = sys.argv[2]
 
 models_names = ["ResNet", "DenseNet", "MaxVit"]
 
-cats = ["Abyssinian", "Bengal", "Birman", "Bombay", "British Shorthair", "Egyptian Mau", "Maine Coon", "Persian", "Ragdoll", "Russian_Blue", "Siamese", "Sphynx"]
+cats = ["Abyssinian", "Bengal", "Birman", "Bombay", "British Shorthair", "Egyptian Mau", "Maine Coon", "Persian", "Ragdoll", "Russian Blue", "Siamese", "Sphynx"]
 
 model = None
 transform = None

@@ -69,7 +69,7 @@ to_json["race"] = {f"{races[torch.argmax(cat_or_dog_prediction)]}": predictions_
 # cat
 if torch.argmax(cat_or_dog_prediction) == 0:
     cats = ["Abyssinian", "Bengal", "Birman", "Bombay", "British Shorthair", "Egyptian Mau", "Maine Coon", "Persian",
-            "Ragdoll", "Russian_Blue", "Siamese", "Sphynx"]
+            "Ragdoll", "Russian Blue", "Siamese", "Sphynx"]
 
     cat_breed_prediction = None
 
