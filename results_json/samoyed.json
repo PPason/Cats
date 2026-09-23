@@ -1,0 +1,32 @@
+{
+    "race": {
+        "dog": 0.9973898530006409
+    },
+    "breed": {
+        "Samoyed": 0.9874953627586365,
+        "Pomeranian": 0.0046917456202209,
+        "Great Pyrenees": 0.0012254887260496616,
+        "Shiba Inu": 0.001108054188080132,
+        "Keeshond": 0.000840301625430584,
+        "Japanese Chin": 0.0007169875898398459,
+        "Scottish Terrier": 0.0005516430246643722,
+        "Havanese": 0.0003970189718529582,
+        "Yorkshire Terrier": 0.0003374414809513837,
+        "Saint Bernard": 0.0002738220209721476,
+        "Boxer": 0.0002379642246523872,
+        "Beagle": 0.0002156079572159797,
+        "Staffordshire Bullterrier": 0.00021074802498333156,
+        "Wheaten Terrier": 0.00020982832938898355,
+        "Pug": 0.00019447039812803268,
+        "Leonberger": 0.00017463845142628998,
+        "English Setter": 0.00017107112216763198,
+        "Chihuahua": 0.00014615515829063952,
+        "English Cocker Spaniel": 0.00014038242807146162,
+        "American Pitbull terrier": 0.00013662634592037648,
+        "American Bulldog": 0.00012978893937543035,
+        "Newfoundland": 0.00011889539746334776,
+        "Miniature Pinscher": 0.00010632750490913168,
+        "German Shorthaired": 9.723301627673209e-05,
+        "Basset Hound": 7.232748612295836e-05
+    }
+}
